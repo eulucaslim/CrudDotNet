@@ -1,0 +1,7 @@
+﻿services:
+  cruddotnet:
+    image: cruddotnet
+    build:
+      context: .
+      dockerfile: Dockerfile
+
